@@ -36,6 +36,10 @@ Link (API): https://github.com/BarreiroReSird/EarthFateApi
 
 I am also building The Fantasy Grid, a Formula 1 team management game in C#/.NET (WPF and SQLite, with a simulation engine covered by xUnit tests), and Togetherly, an Android app in Kotlin and Jetpack Compose.
 
+**DevBible**: A collection of developer references, including commands, snippets and quick guides covering architecture, languages, databases, security, practices and career topics, open to contributions.
+
+Link: https://github.com/GRUS-HQ/DevBible
+
 ## Technologies & Tools
 
 The technologies listed below are the ones I use most often across my projects and practical experience. I also enjoy exploring new languages, frameworks and tools, learning how they work and finding new ways to use them.
