@@ -34,11 +34,11 @@ Status: in progress. The API is rebuilt and has its own tests; the game and API 
 Link (game): https://github.com/BarreiroReSird/EarthFateGame  
 Link (API): https://github.com/BarreiroReSird/EarthFateApi
 
-I am also building The Fantasy Grid, a Formula 1 team management game in C#/.NET (WPF and SQLite, with a simulation engine covered by xUnit tests), and Togetherly, an Android app in Kotlin and Jetpack Compose.
-
 **DevBible**: A collection of developer references, including commands, snippets and quick guides covering architecture, languages, databases, security, practices and career topics, open to contributions.
 
 Link: https://github.com/GRUS-HQ/DevBible
+
+I am also building The Fantasy Grid, a Formula 1 team management game in C#/.NET (WPF and SQLite, with a simulation engine covered by xUnit tests), and Togetherly, an Android app in Kotlin and Jetpack Compose.
 
 ## Technologies & Tools
 
