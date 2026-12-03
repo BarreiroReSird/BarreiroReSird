@@ -46,7 +46,7 @@ Link: https://github.com/GRUS-HQ/DevBible
 
 **PDS Project**: Full-stack project with an Angular frontend and a Node.js/Express API backed by PostgreSQL, featuring JWT authentication, PDF report generation and a Jest test suite. Group project developed for a module.
 
-Link: https://github.com/m0liveira/PDS_project
+Link: https://github.com/BarreiroReSird/PDS-Project
 
 **Loja Social IPCA**: Android app built with Kotlin and Jetpack Compose to modernize IPCA's social store, with role-based portals for employees and beneficiaries, barcode scanning for inventory and a Node.js/Express backend with Firebase. Group project developed for two modules.
 
