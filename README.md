@@ -21,6 +21,8 @@ Status: the source repository is private due to institutional confidentiality. T
 
 Stack: Vue.js 3, C#/.NET, Entity Framework Core, SQL Server, T-SQL, Git, GitHub Actions, Vitest.
 
+Links: [Website](https://cnai.grushq.workers.dev/) | [Source](https://github.com/BarreiroReSird/CNA-Importer-Website)
+
 ### Personal
 
 **[The Mean Machine](https://themeanmachine.grushq.workers.dev/)**: Bilingual (EN/PT) website I built for the amateur engineering team from Portugal that won Red Bull Soapbox in 2018 and took part in Red Bull Flugtag in 2024, with photo galleries for each event.
