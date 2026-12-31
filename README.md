@@ -2,8 +2,9 @@
 
 <img src="https://komarev.com/ghpvc/?username=BarreiroReSird&color=grey&style=flat" alt="Profile views" />
 
-Junior Software Developer based in Braga, Portugal, with a focus on full-stack development. I mainly work with C#/.NET, SQL Server, JavaScript and modern frontend frameworks, while also exploring new languages, technologies and tools. Currently looking for my first full-time software development role.
+Junior Software Developer based in Braga District, Portugal, with a focus on full-stack development. I mainly work with C#/.NET, SQL Server, JavaScript and modern frontend frameworks, while also exploring new languages, technologies and tools. Currently looking for my first full-time software development role.
 
+- Personal site: temporarily unavailable
 - LinkedIn: [linkedin.com/in/barreirocarlos](https://www.linkedin.com/in/barreirocarlos/)
 - Email: [barreiro3carlos@gmail.com](mailto:barreiro3carlos@gmail.com)
 
@@ -15,21 +16,21 @@ I graduated in Computer Systems Engineering from Universidade Polit√©cnica do C√
 
 ### Internship
 
-**[C.N.A.Importer](https://cnai.grushq.workers.dev/)**: Statistical analysis platform for Portugal's Concurso Nacional de Acesso (CNA), developed during my internship at STSI/IPCA (now UPCA) for another internal area of the institute. It centralizes the import, correction and statistical analysis of CNA data, replacing cumulative MS Access files and scattered spreadsheets with a deterministic, traceable workflow, including asynchronous `.mdb` imports with upserts and stored-procedure-backed statistical aggregations.
+**[CNA Data Analysis System](https://cnai.grushq.workers.dev/)**: Statistical analysis platform for Portugal's Concurso Nacional de Acesso (CNA), developed during my internship at STSI/IPCA (now UPCA). It centralizes the import, correction and statistical analysis of CNA data, replacing cumulative MS Access files and scattered spreadsheets with a deterministic, traceable workflow.
 
-Status: the source repository is private due to institutional confidentiality. The linked site is a public presentation I built afterwards to explain the project's functional, architectural and conceptual scope.
+Status: the system source code is private due to institutional confidentiality. The linked site is a public presentation I built afterwards, not a live demo.
 
 Stack: Vue.js 3, C#/.NET, Entity Framework Core, SQL Server, T-SQL, Git, GitHub Actions, Vitest.
 
-Links: [Website](https://cnai.grushq.workers.dev/) | [Source](https://github.com/BarreiroReSird/CNA-Importer-Website)
+Links: [Presentation](https://cnai.grushq.workers.dev/) | [Presentation source](https://github.com/BarreiroReSird/CNA-Importer-Website)
 
 ### Personal
 
-**[The Mean Machine](https://themeanmachine.grushq.workers.dev/)**: Bilingual (EN/PT) website I built for the amateur engineering team from Portugal that won Red Bull Soapbox in 2018 and took part in Red Bull Flugtag in 2024, with photo galleries for each event.
+**[The Mean Machine](https://themeanmachine.grushq.workers.dev/)**: Bilingual (EN/PT) website I built for a team I'm part of that enters Red Bull events to build racing machines. The team won Red Bull Soapbox in 2018 and took part in Red Bull Flugtag in 2024. It documents the machines, their builds, races and crew, with photo galleries for each event.
 
-Status: live public site; source repository is private.
+Status: live public site, source repository is private.
 
-Stack: React 19, Vite, Tailwind CSS 4, Cloudflare Workers.
+Stack: React 19, Vite, Tailwind CSS 4, TypeScript, Cloudflare Workers.
 
 **[FindByName](https://github.com/BarreiroReSird/FindByName)**: A dependency-free Windows tool that searches every drive by file or folder name and creates a timestamped folder of `.lnk` shortcuts on the Desktop, so you can inspect leftovers from uninstalled programs safely, since it never moves or deletes anything. Fully bilingual (PT/EN), documented for non-technical users and released under GPL-3.0.
 
@@ -41,33 +42,20 @@ Status: public but still in alpha. The app is functional, but some features may 
 
 Stack: C#, .NET, WPF, SQLite.
 
-**EarthFate**: A browser RPG where you create a character, train its stats and fight random opponents. Rewritten after the original backend went offline.
+### Other projects
 
-Status: functional but far from complete. The API is rebuilt and has its own tests, but the game and API have not been tested together yet.
-
-Stack: Angular 11 client; Node.js, Express, Google Sheets, JWT, bcrypt and Jest API.
-
-Links: [Game](https://github.com/BarreiroReSird/EarthFateGame) | [API](https://github.com/BarreiroReSird/EarthFateApi)
-
-**[DevBible](https://github.com/GRUS-HQ/DevBible)**: A collection of developer references, including commands, snippets and quick guides covering architecture, distributed systems, languages, databases, security, web, practices, platforms and career topics. Initiated by GRUS HQ, licensed CC BY-SA 4.0 and open to contributions.
-
-Stack: Markdown.
-
-### In Progress
-
-- **[Kora](https://github.com/GRUS-HQ/Kora)**: Open-source (AGPLv3) personal health tracker on Cloudflare's free tier, currently at day zero (architecture defined, implementation starting). *Stack: Vue 3, TypeScript, Tailwind CSS, Cloudflare Workers, Hono, D1.*
-- **The Fantasy Grid**: Formula 1 team management desktop simulation with a deterministic race engine covered by unit tests. *Stack: C#/.NET, WPF, SQLite, xUnit.*
-- **Togetherly**: Native Android application built with modern declarative UI and cloud backend integration. *Stack: Kotlin, Jetpack Compose, Firebase.*
+- **[Earth Fate](https://github.com/BarreiroReSird/EarthFateGame)**: browser RPG with character creation, stat training and battles, backed by a rebuilt REST API ([EarthFateApi](https://github.com/BarreiroReSird/EarthFateApi)) with JWT auth, rate limiting and 98 Jest tests. Status: functional but incomplete, game and API not yet tested end to end. *Stack: Angular, Node.js, Express, JWT, Google Sheets, Jest.*
+- **[Kora](https://github.com/GRUS-HQ/Kora)**: open-source (AGPL-3.0) personal health basics tracker (weight, sleep, hydration and more). Status: pre-alpha, core daily logging implemented with auth and per-user isolation. *Stack: Vue 3, TypeScript, Tailwind CSS, Cloudflare Workers, Hono, D1.*
+- **[DevBible](https://github.com/GRUS-HQ/DevBible)**: collection of developer references (commands, snippets, quick guides). Status: published, open to contributions, CC BY-SA 4.0. *Stack: Markdown.*
+- **The Fantasy Grid**: ambitious Formula 1 team management simulation with a deterministic race engine covered by unit tests. Status: alpha (v0.3.x), active development, source private. *Stack: C#/.NET, WPF, SQLite, xUnit.*
+- **World Racing Manager Pro**: web-based racing team management game inspired by Football Manager. Status: on hold while I finish my final year project, will resume afterwards. *Stack: React, TypeScript, Firebase, Google Sheets.*
+- **[Member-Pulse](https://github.com/BarreiroReSird/Member-Pulse)**: planned multi-association web app for member, dues and correspondence management. Status: pre-development, documentation only. *Stack: Angular, ASP.NET Core, PostgreSQL (planned).*
+- **Togetherly**: native Android application. Status: in progress, source private for now. *Stack: Kotlin, Jetpack Compose, Firebase.*
 
 ### Academic
 
-**[Condominium Management System (PDS)](https://github.com/BarreiroReSird/PDS-Project)**: Condominium management system built as a group project for a module, with role-based access for residents, workers and admins, database migrations and tests covering routes and BPMN-modeled business flows.
-
-Stack: Node.js, Express 5, Knex, PostgreSQL, Passport JWT, bcrypt, Jest, Supertest, Angular 18, RxJS.
-
-**[Loja Social IPCA](https://github.com/Basiiii/LojaSocial-IPCA)**: Android app built to modernize IPCA's social store, with dedicated portals for employees (inventory with barcode scanning and camera, beneficiary and campaign management, analytics) and beneficiaries (aid applications, stock browsing, pickup requests), plus a community website. Group project developed for two modules.
-
-Stack: Kotlin, Jetpack Compose, Material 3, MVVM, Hilt, CameraX, ML Kit, Node.js, Express, Firebase Auth, Firestore, FCM, Next.js.
+- **[Condominium Management System (PDS)](https://github.com/BarreiroReSird/PDS-Project)**: group project for a module: condominium management with role-based access, migrations and tests. Status: completed academic project. *Stack: Node.js, Express, Knex, PostgreSQL, Angular.*
+- **[Loja Social IPCA](https://github.com/Basiiii/LojaSocial-IPCA)**: group project for two modules: Android app modernizing IPCA's social store plus community website. Status: completed academic project. *Stack: Kotlin, Jetpack Compose, Firebase, Next.js.*
 
 ## Technologies & Tools
 
